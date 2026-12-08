@@ -31,21 +31,21 @@
 		<dc:title id="title">Ethan Frome</dc:title>
 		<meta property="file-as" refines="#title">Ethan Frome</meta>
 		<dc:subject id="subject-1">Domestic fiction</dc:subject>
-		<dc:subject id="subject-2">New England--Fiction</dc:subject>
-		<dc:subject id="subject-3">Married people--Fiction</dc:subject>
-		<dc:subject id="subject-4">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-5">Accident victims--Fiction</dc:subject>
-		<dc:subject id="subject-6">Rural poor--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh86004353</meta>
+		<dc:subject id="subject-2">New England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008108378</meta>
+		<dc:subject id="subject-3">Married people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008107177</meta>
+		<dc:subject id="subject-4">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008112615</meta>
+		<dc:subject id="subject-5">Accident victims--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2007100502</meta>
+		<dc:subject id="subject-6">Rural poor--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008110454</meta>
 		<meta property="schema:genre">Fiction</meta>
